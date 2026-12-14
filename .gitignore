@@ -1,0 +1,31 @@
+# Keil MDK build output
+MDK-ARM/work_11/
+MDK-ARM/Listings/
+MDK-ARM/Objects/
+
+# Keil GUI state & listings
+*.uvguix.*
+*.lst
+
+# Build artifacts (generic)
+*.o
+*.d
+*.crf
+*.axf
+*.hex
+*.bin
+*.map
+*.lnp
+*.htm
+*.iex
+*.dep
+*.scvd
+*.bak
+
+# VS Code / UV4 / keil-assistant logs
+*.log
+*.log.lock
+
+# J-Link
+JLinkLog.txt
+*.jlink

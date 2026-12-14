@@ -11,7 +11,7 @@
       <ToolsetNumber>0x4</ToolsetNumber>
       <ToolsetName>ARM-ADS</ToolsetName>
       <pCCUsed>5060960::V5.06 update 7 (build 960)::.\ARMCC</pCCUsed>
-      <uAC6>0</uAC6>
+      <uAC6>1</uAC6>
       <TargetOption>
         <TargetCommonOption>
           <Device>STM32F103C8</Device>
@@ -314,7 +314,7 @@
           </ArmAdsMisc>
           <Cads>
             <interw>1</interw>
-            <Optim>1</Optim>
+            <Optim>2</Optim>
             <oTime>0</oTime>
             <SplitLS>0</SplitLS>
             <OneElfS>1</OneElfS>
@@ -323,13 +323,13 @@
             <PlainCh>0</PlainCh>
             <Ropi>0</Ropi>
             <Rwpi>0</Rwpi>
-            <wLevel>2</wLevel>
+            <wLevel>3</wLevel>
             <uThumb>0</uThumb>
             <uSurpInc>0</uSurpInc>
             <uC99>1</uC99>
             <uGnu>0</uGnu>
             <useXO>0</useXO>
-            <v6Lang>5</v6Lang>
+            <v6Lang>3</v6Lang>
             <v6LangP>3</v6LangP>
             <vShortEn>1</vShortEn>
             <vShortWch>1</vShortWch>
@@ -788,6 +788,56 @@
               <FileType>5</FileType>
               <FilePath>.\code\gamma.h</FilePath>
             </File>
+            <File>
+              <FileName>app_protocol.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>.\code\app_protocol.c</FilePath>
+            </File>
+            <File>
+              <FileName>app_protocol.h</FileName>
+              <FileType>5</FileType>
+              <FilePath>.\code\app_protocol.h</FilePath>
+            </File>
+            <File>
+              <FileName>app_flash.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>.\code\app_flash.c</FilePath>
+            </File>
+            <File>
+              <FileName>app_flash.h</FileName>
+              <FileType>5</FileType>
+              <FilePath>.\code\app_flash.h</FilePath>
+            </File>
+            <File>
+              <FileName>app_motor.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>.\code\app_motor.c</FilePath>
+            </File>
+            <File>
+              <FileName>app_motor.h</FileName>
+              <FileType>5</FileType>
+              <FilePath>.\code\app_motor.h</FilePath>
+            </File>
+            <File>
+              <FileName>app_temp.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>.\code\app_temp.c</FilePath>
+            </File>
+            <File>
+              <FileName>app_temp.h</FileName>
+              <FileType>5</FileType>
+              <FilePath>.\code\app_temp.h</FilePath>
+            </File>
+            <File>
+              <FileName>app_gamma.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>.\code\app_gamma.c</FilePath>
+            </File>
+            <File>
+              <FileName>app_gamma.h</FileName>
+              <FileType>5</FileType>
+              <FilePath>.\code\app_gamma.h</FilePath>
+            </File>
           </Files>
         </Group>
         <Group>
@@ -800,8 +850,8 @@
   <RTE>
     <apis/>
     <components>
-      <component Cclass="CMSIS" Cgroup="CORE" Cvendor="ARM" Cversion="4.3.0" condition="CMSIS Core">
-        <package name="CMSIS" schemaVersion="1.3" url="http://www.keil.com/pack/" vendor="ARM" version="4.5.0"/>
+      <component Cclass="CMSIS" Cgroup="CORE" Cvendor="ARM" Cversion="6.1.1" condition="ARMv6_7_8-M Device" ymlID="CMSIS:CORE">
+        <package name="CMSIS" schemaVersion="1.7.40" url="https://www.keil.com/pack/" vendor="ARM" version="6.2.0"/>
         <targetInfos>
           <targetInfo name="work_11"/>
         </targetInfos>
