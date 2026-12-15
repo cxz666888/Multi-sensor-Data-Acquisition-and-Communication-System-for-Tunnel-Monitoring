@@ -1,13 +1,20 @@
-# Keil MDK build output
-MDK-ARM/work_11/
-MDK-ARM/Listings/
-MDK-ARM/Objects/
+# ============================================================
+# Root .gitignore — covers both sub-projects (multi-sensor, HTV)
+# ============================================================
 
-# Keil GUI state & listings
+# ----- Keil MDK-ARM build output (applies to both projects) -----
+Objects/
+Listings/
+MDK-ARM/*/
+
+# ----- Keil GUI state, listings, backups -----
 *.uvguix.*
+*.uvgui.*
 *.lst
+*.bak
+*.saved_uv4
 
-# Build artifacts (generic)
+# ----- Build artifacts (generic) -----
 *.o
 *.d
 *.crf
@@ -20,12 +27,19 @@ MDK-ARM/Objects/
 *.iex
 *.dep
 *.scvd
-*.bak
 
-# VS Code / UV4 / keil-assistant logs
+# ----- Logs -----
 *.log
 *.log.lock
 
-# J-Link
+# ----- J-Link -----
 JLinkLog.txt
 *.jlink
+
+# ----- Qt (HTV/qt host application) -----
+*.pro.user
+build-*/
+moc_*.cpp
+qrc_*.cpp
+ui_*.h
+*.obj
